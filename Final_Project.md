@@ -16,9 +16,11 @@
  สีที่ใช้เป็นโทน ฟ้า ขาว ซึ่งจะทำให้ดูรู้สึกสบายตาสบายใจต่อการใช้งาน โดยปุ่ม จะมีสีเขียวอ่อน ทำให้ดูรู้สึกเป็นธรรมชาติไปอีก
 # สรุป APIs ที่ใช้งาน ประกอบไปด้วย
 
-
+## Firebase
+### request
 https://horyuni.firebaseio.com/post.json
-ตัวอย่างของ response ของ API
+
+### ตัวอย่างของ response ของ API
 <img src="https://firebasestorage.googleapis.com/v0/b/horyuni.appspot.com/o/json.PNG?alt=media&token=bbcfba18-ccf4-4c78-b7e4-515128eefd81" width="100%"> 
 
 
