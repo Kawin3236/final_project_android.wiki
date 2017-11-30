@@ -24,5 +24,5 @@ https://console.firebase.google.com/project/horyuni/overview
 ใส่ Link ของ VDO สำหรับการนำเสนอผลงาน
 ใส่ Link ของไฟล์ APK
 # Espresso Test UI Test
-<img src="https://firebasestorage.googleapis.com/v0/b/horyuni.appspot.com/o/EspressoTest%2FallTest.PNG?alt=media&token=ded88280-db2c-4d18-9672-ecd53cc0b767" >
+<img src="https://firebasestorage.googleapis.com/v0/b/horyuni.appspot.com/o/EspressoTest%2FallTest.PNG?alt=media&token=ded88280-db2c-4d18-9672-ecd53cc0b767" high = "50%">
 ที่เหลือเป็นส่วนของการTestการใส่รูป และ การแชร์ ครับหาวิธีทำไม่ได้จริงๆ
