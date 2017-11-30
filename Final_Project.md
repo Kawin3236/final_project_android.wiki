@@ -18,11 +18,11 @@
 
 
 https://horyuni.firebaseio.com/post.json
-
+ตัวอย่างของ response ของ API
 <img src="https://firebasestorage.googleapis.com/v0/b/horyuni.appspot.com/o/json.PNG?alt=media&token=bbcfba18-ccf4-4c78-b7e4-515128eefd81" width="100%"> 
 
-ตัวอย่างของ parameter ต่าง ๆ ที่ส่งไปยัง API
-ตัวอย่างของ response ของ API
+
+
 ใส่ Link ของ VDO สำหรับการนำเสนอผลงาน
 ใส่ Link ของไฟล์ APK
 # Espresso Test UI Test
