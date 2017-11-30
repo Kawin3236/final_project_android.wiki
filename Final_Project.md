@@ -15,29 +15,18 @@
 
  สีที่ใช้เป็นโทน ฟ้า ขาว ซึ่งจะทำให้ดูรู้สึกสบายตาสบายใจต่อการใช้งาน โดยปุ่ม จะมีสีเขียวอ่อน ทำให้ดูรู้สึกเป็นธรรมชาติไปอีก
 ## สรุป APIs ที่ใช้งาน ประกอบไปด้วย
-ชื่อ URL ของ
-https://console.firebase.google.com/project/horyuni/overview
+
 
 https://horyuni.firebaseio.com/post.json
+
+<img src="https://firebasestorage.googleapis.com/v0/b/horyuni.appspot.com/o/json.PNG?alt=media&token=bbcfba18-ccf4-4c78-b7e4-515128eefd81" width="100%"> 
 
 ตัวอย่างของ parameter ต่าง ๆ ที่ส่งไปยัง API
 ตัวอย่างของ response ของ API
 ใส่ Link ของ VDO สำหรับการนำเสนอผลงาน
 ใส่ Link ของไฟล์ APK
 # Espresso Test UI Test
-
--L-BrGc6SLW9k73_MlpV: {
-date: "30-11-2017 19:18",
-id: "-L-BrGc6SLW9k73_MlpV",
-moreDetail: "ขายสัญญาหอ U-Place3 ชั้น 4 ใน RNP เพียง 7000 บาทจากราคาเต็ม 10000 บาท มี WIFI , Cable TV และเฟอร์นิเจอร์ครบถ้วน -เตียง 2 ตัว -ตู้เสื้อผ้าตู้ใหญ่ 1 ตู้ เล็ก1ตู้ -โต๊ะเขียนหนังสือแบบยาว สามารถนั่งอ่านหนังสือได้ 2 คน -เก้าอี้ 2 ตัว -เครื่องปรับอากาศ -เครื่องทำน้ำอุ่น -ทีวีสีจอแบน 1 เครื่อง -ตู้เย็น 1 ตู้ "อัตราค่าเช่าเพียง 4,500 บาทต่อเดือน อัตราค่าไฟ 8 บาท อัตราค่าน้ำ 18 บาท" สนใจติดต่อ 0941300906(เบนซ์) Line id : nitinat หรือติดต่อทาง inbox ได้ 24 ชั่วโมงเลยค่ะ",
-name: "Uplace",
-uriProfile: "https://graph.facebook.com/1587827767944875/picture?height=35&width=35&migration_overrides=%7Boctober_2012%3Atrue%7D",
-url: "https://firebasestorage.googleapis.com/v0/b/horyuni.appspot.com/o/image%2F1512044298254.jpg?alt=media&token=e69180ef-bdda-4eac-b8a2-01d987353a13",
-url2: "https://firebasestorage.googleapis.com/v0/b/horyuni.appspot.com/o/image%2F1512044298271.jpg?alt=media&token=485abc4e-e835-417f-8608-e4fa36cfee3e",
-url3: "https://firebasestorage.googleapis.com/v0/b/horyuni.appspot.com/o/image%2F1512044298283.jpg?alt=media&token=1dfc852f-5a2a-4baa-af80-1e26678eafe1",
-username: "Kawin Smathi",
-zone: "RNP"
-},
+<img src="https://firebasestorage.googleapis.com/v0/b/horyuni.appspot.com/o/EspressoTest%2FallTest.PNG?alt=media&token=ded88280-db2c-4d18-9672-ecd53cc0b767" width="100%"> 
 
 
 
