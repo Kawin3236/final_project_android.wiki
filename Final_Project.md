@@ -15,7 +15,7 @@
 
  สีที่ใช้เป็นโทน ฟ้า ขาว ซึ่งจะทำให้ดูรู้สึกสบายตาสบายใจต่อการใช้งาน โดยปุ่ม จะมีสีเขียวอ่อน ทำให้ดูรู้สึกเป็นธรรมชาติไปอีก
 # สรุป APIs ที่ใช้งาน ประกอบไปด้วย
-
+## Facebook
 ## Firebase
 ### request
 https://horyuni.firebaseio.com/post.json
@@ -33,6 +33,9 @@ https://horyuni.firebaseio.com/post.json
 # Link APK
 
 https://drive.google.com/drive/folders/1VODpB-6Go5o3z2VCH-qzjGxkrsiHYEHD
+
+# Google Play
+https://play.google.com/store/apps/details?id=kmitl.kawin58070006.horyuni
 
 
 
